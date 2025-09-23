@@ -10,6 +10,7 @@ export default function Navigation() {
   const navigationItems = [
     { href: '/', label: 'Home' },
     { href: '/collection', label: 'Collection' },
+    { href: '/bespoke', label: 'Bespoke' },
     { href: '/craftsmanship', label: 'Craftsmanship' },
     { href: '/about', label: 'Our Story' },
     { href: '/contact', label: 'Contact' },
